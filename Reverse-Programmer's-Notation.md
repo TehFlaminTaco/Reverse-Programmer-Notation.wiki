@@ -1,0 +1,3 @@
+The idea of this language was to try to write a stack based programming language using the syntax of Reverse Polish Notation. “a b +”. Although languages already exist that do this, eg. PostScript, None do it so that any RPN would implicitly work. Essentially, this was designed to Turing Complete Reverse Polish Notation.
+Initially written in Lua, RProgN is an interpreted esoteric language. It contains two memory blocks, the Reg <Stack> and the Mem <Associative Array>.
+The syntax itself is split up into whitespace separated ‘functions’, which are run from left to right. In RProgN, constants do not exist, instead, each number and string counts as a default ‘function’, which can be overwritten.

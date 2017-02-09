@@ -195,7 +195,7 @@ Any word, even those that are otherwise strings, that is prefixed with `~` will 
 
 So `~22+` executes as `2 2 +`.
 
-Strings, like usual, offer unique behavoir in a ZSS. `~"Hello"p` executes as `"Hello" p`, And `\`` pushes the letter that follows it. Meaning `~\`hp` executes as `\`h p`.
+Strings, like usual, offer unique behavoir in a ZSS. `~"Hello"p` executes as `"Hello" p`, And `\` ` pushes the letter that follows it. Meaning `~\`hp` executes as `\`h p`.
 
 [Try it online!](https://tio.run/nexus/rprogn#@19nZKRdwFWn5JGak5OvBGQlZBT8/w8A "RProgN – TIO Nexus")
 

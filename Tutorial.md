@@ -80,7 +80,7 @@ And of course, all of those strings push `Hello, World! How are you?` to the sta
 
 Strings aren't words, they're an exception. There is no way to change the behaviour of these strings, `"a" '"h"' = "h"` will still push the string `h` to the stack, even though mem now sees `"h"` as `"a"`.
 
-The Exception to the Exception, is the usage of ` `` ` at the start of a word. This is a dynamic word, which pushes the related string to the stack. ` ``Hello!` pushes the string `Hello!`. ` `` `` ` will push a single `\``. And like Numbers, these _can_ have their behaviour reassigned.
+The Exception to the Exception, is the usage of \` at the start of a word. This is a dynamic word, which pushes the related string to the stack. ` \`Hello!` pushes the string `Hello!`. ` \`\` ` will push a single ` \` `. And like Numbers, these _can_ have their behaviour reassigned.
 
 [Try it online!](https://tio.run/nexus/rprogn#@6/kkZqTk6@jEJ5flJOiqOCRX66QWJSqUJlfaq@koKBQwAVToARRoYSmpIBLHapAHahAHd0MdYQJSurYLAEp4EoIzs9NBTISgkuKMvPSixUK/v8HAA "RProgN – TIO Nexus")
 

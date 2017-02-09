@@ -105,6 +105,20 @@ General navigation of the stack and math is fairly simple. Below are some of the
 
 [Here's a full list](https://tehflamintaco.github.io/Reverse-Programmer-Notation/CommandTable.html)
 
+## I/O
+
+### Explicit
+
+One can explicitly push a line from STDIN using the `read` command. This will eventually return `nil`, when there is nothing left of STDIN.
+
+As for writing to STDOUT explicitly, the function `p` will print the stringified version of the top of the stack, followed by a newline. `w` is the same, without the trailing newline.
+
+### Implicit
+
+RProgN will, after processing has finished, pop and print every value on the reg stack, until empty. All but the last value will have a newline appended.
+
+Also, any values passed to the command line will defaultly be on the Reg Stack.
+
 ## Sugar
 
 For most words, there are words that are Synonymous with it. The function `floor` can also be written as `_`, `char` can be `c`, and much more. Redefining one of these words will not effect their sugar, and visa versa. `"DoNothin'" "char" = 65 c` Still pushes an `A` to the regstack. Although, by default, RProgN sees all sugar identically.
